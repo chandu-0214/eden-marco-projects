@@ -1,0 +1,26 @@
+[project]
+name = "eden-marco"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chandu-0214", email = "ncr02141997@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+    "langchain>=1.7.1",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "langchain-tavily>=0.2.18",
+    "python-dotenv>=1.2.4",
+    "tavily>=1.1.0",
+]
+
+[project.scripts]
+eden-marco = "eden_marco:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
