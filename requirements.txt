@@ -12,3 +12,4 @@ langchain-text-splitters
 asyncio
 certifi
 bs4
+streamlit>=1.42.0
