@@ -6,3 +6,9 @@ isort
 langchain_groq
 langchain_tavily
 tavily
+langchain-pinecone
+langchain_community
+langchain-text-splitters
+asyncio
+certifi
+bs4

@@ -6,6 +6,8 @@ from langchain.tools import tool
 from langchain_core.messages import HumanMessage, SystemMessage
 from tavily import TavilyClient
 from langchain_tavily import TavilySearch
+from pydantic import BaseModel, Field
+from typing import List
 
 load_dotenv()
 
@@ -28,12 +30,15 @@ llm = ChatOpenAI(
 #     return str(results)
 
 tools = [TavilySearch()]
-agent = create_agent(llm, tools)
+class AgentResponse(BaseModel):
+    response: str = Field(..., description="The final response from the agent")
+agent = create_agent(llm, tools, response_format=AgentResponse)
 response = agent.invoke({"messages": [HumanMessage(content="What is the weather in Bengaluru and provide the forecast for the next 3 days?")]})
+
+
+
 for m in response["messages"]:
     m.pretty_print()
-
-
 
 
 
