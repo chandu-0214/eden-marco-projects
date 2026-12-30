@@ -14,7 +14,12 @@ certifi
 bs4
 streamlit>=1.42.0
 langgraph
-
+langchain-chroma
+langgraph-cli[inmem]
+pydantic
+tiktoken
+langchain-unstructured
+unstructured
 
 
 
