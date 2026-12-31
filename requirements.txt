@@ -20,6 +20,7 @@ pydantic
 tiktoken
 langchain-unstructured
 unstructured
+FastMCP
 
 
 

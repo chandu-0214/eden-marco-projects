@@ -12,6 +12,7 @@ dependencies = [
     "black>=26.12.0",
     "bs4>=0.0.2",
     "certifi>=2026.11.20",
+    "fastmcp>=4.2.12",
     "isort>=9.0.2",
     "langchain>=1.7.1",
     "langchain-chroma>=1.2.0",
