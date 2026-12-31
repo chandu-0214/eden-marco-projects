@@ -227,3 +227,6 @@ __marimo__/
 
 # Chroma files
 .chroma_db/
+
+# Ignore the deep-agents-video directory
+# /deep-agents-video/
